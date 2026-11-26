@@ -15,7 +15,7 @@ intro: >
 
 # Base URL. Leave blank for local dev; set to https://yourdomain.com before you
 # deploy so canonical links, sitemap.xml, and social cards resolve correctly.
-base_url: ""
+base_url: "https://keandre.studio"
 
 email: plain.alcoves.0e@icloud.com
 location: Dallas–Fort Worth, Texas
