@@ -26,8 +26,9 @@ The same shape as any production reporting system, scaled down:
 
 **Ingest → store → compute → render → deliver → monitor**
 
-- **Ingest** — pull prices and corporate actions from [source] on a schedule,
-  with retries and a raw-response cache so a failed run never loses a day.
+- **Ingest** — pull prices and corporate actions from Yahoo Finance's free data on a
+  schedule and combine them with my own list of positions, with retries and a
+  raw-response cache so a failed run never loses a day.
 - **Store** — append-only price history plus a positions table, so any past
   report can be regenerated exactly.
 - **Compute** — time-weighted returns, contribution by holding, drawdown, and

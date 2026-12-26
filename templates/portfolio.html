@@ -24,7 +24,7 @@
     <article class="port-card pro">
       <header class="port-card-head">
         <span class="port-cat">{{ p.category }}</span>
-        <span class="port-status port-status--active">{{ p.status }}</span>
+        <span class="port-status {% if p.status == 'Completed' %}port-status--arch{% else %}port-status--active{% endif %}">{{ p.status }}</span>
       </header>
       <h3>{{ p.title }}</h3>
       <div class="port-body">

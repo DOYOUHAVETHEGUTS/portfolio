@@ -9,9 +9,9 @@ tagline: Data, analytics, AI, and security systems.
 
 # The 30-second pitch. Keep it to two sentences.
 intro: >
-  I analyze freight revenue and forecast performance for a global cargo network,
-  and I build the systems that do it — data pipelines, models, applications, and
-  the infrastructure underneath them.
+  I coordinate trucking operations for a global air cargo network, and I build the
+  tools the work runs on: dashboards, schedule and lateness reporting, data pipelines,
+  and applications. Before that I was a financial analyst in the same division.
 
 # Base URL. Leave blank for local dev; set to https://yourdomain.com before you
 # deploy so canonical links, sitemap.xml, and social cards resolve correctly.
@@ -76,7 +76,7 @@ professional_projects:
     approach: Trained forecasting and clustering models on 10+ years of financial and operational records to project spend and automatically flag anomalies against expected patterns.
     tools: [Python, R, Alteryx Intelligence Suite, Jupyter, SQL]
     outcome: Improved forecast accuracy and shifted cost oversight from reactive to proactive, surfacing savings opportunities earlier in the spending cycle.
-    status: Active (production)
+    status: In use · run by the finance team
 
   - title: Customer Segmentation for Enterprise Migration
     category: Customer Analytics
@@ -84,7 +84,7 @@ professional_projects:
     approach: Built customer-analytics and segmentation models and partnered with commercial-strategy and finance to translate segments into an engagement and migration plan.
     tools: [Python, SQL, Tableau, Excel]
     outcome: Supported migration of 150+ enterprise customers; identified $3M+ in strategic cost savings.
-    status: Active (production)
+    status: Completed
 
   - title: Econometric & Causal Driver Modeling
     category: Statistical Modeling
@@ -92,7 +92,7 @@ professional_projects:
     approach: Applied regression and econometric modeling to estimate driver effects, complemented by Monte Carlo simulation to quantify uncertainty and risk across scenarios.
     tools: [R, RStudio, STATA, Python]
     outcome: Gave stakeholders defensible, driver-based reasoning behind forecasts rather than surface-level trend descriptions.
-    status: Active (production)
+    status: In use · run by the finance team
 
   - title: Governed, Reproducible Data Pipelines
     category: Data Engineering
@@ -100,4 +100,4 @@ professional_projects:
     approach: Engineered automated ingestion and classification pipelines that parse varying data structures, placed under GitHub version control with documentation; integrated LLM-assisted development (GitHub Copilot) to accelerate delivery.
     tools: [Alteryx, Python, SQL, Git/GitHub, VBA]
     outcome: Eliminated 100+ hours of manual work annually; downstream models are now reproducible, version-controlled, and audit-ready.
-    status: Active (production)
+    status: In use · run by the finance team
