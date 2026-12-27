@@ -11,7 +11,6 @@ period: 2026
 type: AI pipeline · Full-stack application
 summary: Turns textbooks, papers, and language material into grounded, exam- or goal-targeted study output, then delivers it to your inbox one section at a time — and, as the same targeting idea generalized, language-proficiency plans and job-specific interview prep. A four-agent Python pipeline with grounding checks and a FastAPI dashboard.
 stack: [Python, FastAPI, Anthropic API, pypdf, python-docx, reportlab, SQLite, Jinja2]
-repo: https://github.com/DOYOUHAVETHEGUTS/studyforge
 demo: /apps/studyforge/
 demo_embed: true
 demo_note: Three versions, oldest to newest. v1 is the original desktop prototype, v2 the in-browser study app, v3 the deployed service.
@@ -244,6 +243,8 @@ page at the end, so the practice happens before the answers are visible.
 The demo panel above lets you switch between all three: v1 re-creates the
 original prototype, v2 is the study app that runs with nothing installed, and v3
 opens the deployed service.
+
+The source code is private. I'm happy to walk through it in a conversation.
 
 ## What I'd do differently
 
