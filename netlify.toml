@@ -1,0 +1,4 @@
+# Netlify reads this file when the repo is linked, so no settings are needed there.
+[build]
+  command = "pip install -r requirements.txt && python build.py --theme retro"
+  publish = "dist"
